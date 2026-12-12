@@ -75,7 +75,7 @@ jobs:
           $tsIP = $null
           $retries = 0
           while (-not $tsIP -and $retries -lt 10) {
-              $tsIP = $tailscaleExe = Join-Path $env:ProgramFiles "Tailscale\tailscale.exe" ip -4
+              $tsIP = $tailscaleExe = Join-Path $env:ProgramFiles "Tailscale\tailscale.exe"
               Start-Sleep -Seconds 5
               $retries++
           }
